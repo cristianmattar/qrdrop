@@ -27,7 +27,8 @@ sudo apt install qrencode
 git clone https://github.com/cristianmattar/qrdrop.git
 cd qrdrop
 chmod +x qrdrop.py
-ln -s "$PWD/qrdrop.py" ~/.local/bin/qrdrop
+mkdir -p ~/.local/bin
+ln -sfn "$PWD/qrdrop.py" ~/.local/bin/qrdrop
 ```
 
 Se o firewall estiver ativo, libere a porta:
